@@ -67,3 +67,6 @@ versions:
   0.1.0:
     artifactTag: 0.1.0
     description: Initial preview
+  0.2.0:
+    artifactTag: 0.2.0
+    description: ClickHouse on schemaVersion v1beta1
