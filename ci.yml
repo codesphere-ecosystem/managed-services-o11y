@@ -140,7 +140,7 @@ run:
       parameters:
         storage: 10240
         cpu: 10
-        memory: 2048
+        memory: 4096
         instances: 1
     config: {}
     secrets:
@@ -155,7 +155,7 @@ run:
       parameters:
         storage: 10240
         cpu: 5
-        memory: 512
+        memory: 4096
     config:
       version: "18.6"
       userName: grafana
